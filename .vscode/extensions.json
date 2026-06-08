@@ -1,0 +1,21 @@
+{
+    "recommendations": [
+        // Editing *.drawio.svg files directly in VS Code
+        "",
+
+        // Some convenient extensions for editing reStructuredText files
+        "",
+
+        // Linting and live preview for score docs
+        "",
+
+        // ErrorLens highlights errors and warnings in your code / docs
+        "",
+
+        // Linting and formatting for Python (LSP via ruff server)
+        "",
+
+        // BasedPyright for python various type checking improvements and pylance features
+        "",
+    ]
+}

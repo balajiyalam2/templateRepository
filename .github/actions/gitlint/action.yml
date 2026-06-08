@@ -23,8 +23,8 @@ inputs:
     required: false
 runs:
   using: "docker"
-  image: "jorisroovers/gitlint:0.19.1"
-  entrypoint: /bin/sh
+  image: #Example: "jorisroovers/gitlint:0.19.1"
+  entrypoint: #Example: /bin/sh
   args:
     - -c
     - |
