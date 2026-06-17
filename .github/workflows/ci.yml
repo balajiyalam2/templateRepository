@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Validate repository structure
+        run: |
+          echo "Repository structure:"
+          find . -not -path './.git/*' | sort
+          echo ""
+          echo "Required files check:"
+          for file in README.md LICENSE .gitignore CONTRIBUTING.md; do
+            if [ -f "$file" ]; then
+              echo "  ✓ $file"
+            else
+              echo "  ✗ $file (missing)"
+              exit 1
+            fi
+          done
